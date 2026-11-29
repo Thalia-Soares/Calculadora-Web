@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Configurações gerais da página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("imagens/fundo-verde.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* Área principal da calculadora */
+.calculadora {
+    width: 650px;
+    max-width: 94%;
+    padding: 28px 35px;
+    background: linear-gradient(
+        145deg,
+        #FFFDF6,
+        #eafcce
+    );
+    border-radius: 30px;
+    box-shadow:
+    0 8px 15px rgba(72, 94, 48, 0.12),
+    0 18px 35px rgba(72, 94, 48, 0.22),
+    0 0 0 2px rgba(129, 157, 91, 0.18);
+}
+
+/* Formatação do título */
+.titulo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #94B16F;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 15px;
+    margin: 0 0 18px;
+}
+
+/* Elementos decorativos do título */
+.flor {
+    color: #718D4D;
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+/* Área de exibição dos números e resultados */
+
+/* Área de exibição dos números e resultados */
+#display {
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+    background: linear-gradient(
+        145deg,
+        #E4F1D7,
+        #D5E7B8
+    );
+    color: #617C43;
+    border-radius: 20px;
+    box-shadow: 4px 6px 0 #C4D8A9;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 22px;
+    font-weight: normal;
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+
+/* Organização dos botões em colunas */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Estilização geral dos botões */
+button {
+    height: 55px;
+    border: none;
+    border-radius: 17px;
+    background: linear-gradient(
+        145deg,
+        #E4F1D7,
+        #D5E7B8
+    );
+    color: #617C43;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 11px;
+    cursor: pointer;
+    box-shadow: 4px 5px 0 #C4D8A9;
+    transition: 0.2s;
+}
+
+/* Efeito visual dos botões ao passar o cursor */
+button:hover {
+    background: linear-gradient(
+        145deg,
+        #BEDA9D,
+        #B3D07E
+    );
+    transform: translateY(-2px);
+}
+
+/* Animação ao pressionar os botões */
+button:active,
+button.clicado {
+    animation: piscar 0.25s ease;
+}
+
+/* Estilização dos botões de operações matemáticas */
+button[data-operador] {
+    background: linear-gradient(
+        145deg,
+        #B3D07E,
+        #94B16F
+    );
+    color: white;
+    box-shadow: 4px 5px 0 #829F5D;
+}
+
+button[data-operador]:hover {
+    background: linear-gradient(
+        145deg,
+        #A3C477,
+        #829F5D
+    );
+}
+
+/* Estilização dos botões de limpeza e resultado */
+button[data-acao="limpar"],
+.btn_igual {
+    background: linear-gradient(
+        145deg,
+        #BEDA9D,
+        #B3D07E
+    );
+    color: #617C43;
+}
+
+button[data-acao="limpar"] {
+    box-shadow: 4px 5px 0 #AFCB8F;
+}
+
+button[data-acao="limpar"]:hover {
+    background: #A8C77A;
+}
+
+/* Ajustes específicos para o botão de resultado */
+.btn_igual {
+    grid-column: span 3;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        #94B16F,
+        #718D4D
+    );
+    color: white;
+    box-shadow: 4px 5px 0 #829F5D;
+}
+
+.btn_igual:hover {
+    background: linear-gradient(
+        135deg,
+        #829F5D,
+        #617C43
+    );
+}
+
+/* Definição da animação dos botões */
+@keyframes piscar {
+    0% {
+        filter: brightness(1);
+        transform: scale(1);
+    }
+
+    50% {
+        filter: brightness(1.5);
+        transform: scale(.94);
+    }
+
+    100% {
+        filter: brightness(1);
+        transform: scale(1);
+    }
+}
+
+/* Adaptação do layout para telas menores */
+@media (max-width: 480px) {
+    .calculadora {
+        padding: 20px;
+    }
+
+    .titulo {
+        font-size: 12px;
+    }
+
+    button {
+        height: 48px;
+        font-size: 9px;
+    }
+
+    #display {
+        font-size: 16px;
+    }
+}

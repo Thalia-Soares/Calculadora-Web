@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculadora</title>
+
+    <link rel="stylesheet" href="calculadora.css">
+    <script src="funcoes.js" defer></script>
+</head>
+
+<body>
+    <main class="calculadora">
+
+        <h1 class="titulo">
+            <span class="flor">✿</span>
+                Calculadora
+            <span class="flor">❀</span>
+        </h1>
+
+        <output id="display" aria-live="polite">0</output>
+
+        <div class="botoes">
+
+            <button data-numero="7">7</button>
+            <button data-numero="8">8</button>
+            <button data-numero="9">9</button>
+            <button data-operador="+">+</button>
+
+            <button data-numero="4">4</button>
+            <button data-numero="5">5</button>
+            <button data-numero="6">6</button>
+            <button data-operador="-">-</button>
+
+            <button data-numero="1">1</button>
+            <button data-numero="2">2</button>
+            <button data-numero="3">3</button>
+            <button data-operador="*">*</button>
+
+            <button data-acao="apagar">⌫</button>
+            <button data-numero="0">0</button>
+            <button data-acao="limpar">C</button>
+            <button data-operador="/">/</button>
+
+            <button data-acao="decimal">.</button>
+            <button data-acao="igual" class="btn_igual">=</button>
+
+        </div>
+
+    </main>
+</body>
+</html>
