@@ -37,3 +37,4 @@ Não é necessária a instalação de ferramentas adicionais para executar a apl
 - `calculadora.css`: estilos e aparência visual.
 - `funcoes.js`: funcionalidades e operações matemáticas.
 - `imagens`: arquivos de imagem utilizados na interface.
+- `README.md`: documentação do projeto.
